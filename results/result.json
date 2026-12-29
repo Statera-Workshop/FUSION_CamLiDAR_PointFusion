@@ -1,0 +1,17 @@
+{
+ "name": "fru4_pointfusion",
+ "group": "P4_FRUSTUM",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the median of the frustum points",
+ "metric": "val objects with centre error < 0.5 m (class mean, given 2D boxes)",
+ "value": 0.8562,
+ "chance": 0.3888,
+ "first10_loss": 0.83511,
+ "last10_loss": 0.1987,
+ "gpu_h": 0.03,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 11:36",
+ "notes": "PointFusion (Xu et al. 2018): image features of the crop (ResNet-18) joined to global and point features, every point predicts its offset to the box and a confidence, best point wins; class values [0.778, 0.884, 0.907], reference [0.064, 0.625, 0.477]; median heading error 2.5 deg (modulo 180); 12885 train / 3593 val objects, 12000 steps, batch 64; peak VRAM 1.6 GiB; seed 777"
+}
